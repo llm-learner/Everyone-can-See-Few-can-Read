@@ -44,10 +44,9 @@
 
 </div>
 
-## 🤝 贡献
+## 👥 作者贡献
 
-欢迎通过 [Issue](https://github.com/llm-learner/Everyone-can-See-Few-can-Read/issues) 反馈问题、报告编码器 bug 或讨论防御思路；
-改进代码与文档请直接提交 [Pull Request](https://github.com/llm-learner/Everyone-can-See-Few-can-Read/pulls)。
+杜文超、魏一鸣、许培盛、王俊逸为共同第一作者，贡献相同。
 
 ## 📄 许可
 

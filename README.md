@@ -46,12 +46,10 @@ Type a Chinese sentence, turn it into "ciphertext" no human can read — but LLM
 
 </div>
 
-## 🤝 Contributing
+## 👥 Author Contributions
 
-Found a bug in the encoder, or want to discuss defenses? Open an
-[Issue](https://github.com/llm-learner/Everyone-can-See-Few-can-Read/issues).
-Code and documentation improvements are welcome via
-[Pull Request](https://github.com/llm-learner/Everyone-can-See-Few-can-Read/pulls).
+Wenchao Du, Yiming Wei, Peisheng Xu, and Junyi Wang are co-first authors
+with equal contribution.
 
 ## 📄 License
 
