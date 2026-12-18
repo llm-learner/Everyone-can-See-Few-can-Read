@@ -34,7 +34,7 @@
 
 <div align="center">
 
-### [👉 E2 在线加密器](https://llm-learner.github.io/Everyone-can-See-Few-can-Read/)
+### [👉 在线加密器](https://llm-learner.github.io/Everyone-can-See-Few-can-Read/)
 
 输入一句中文，一键变成人人看不懂、大模型读得懂的「密文」：
 
