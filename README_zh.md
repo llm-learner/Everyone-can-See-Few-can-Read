@@ -30,7 +30,7 @@
 
 <div align="center">
 
-### [👉 E2 在线加密器](https://htmlpreview.github.io/?https://raw.githubusercontent.com/llm-learner/Everyone-can-See-Few-can-Read/main/demo.html)
+### [👉 E2 在线加密器](https://cdn.jsdelivr.net/gh/llm-learner/Everyone-can-See-Few-can-Read@main/demo.html)
 
 输入一句中文，一键变成人人看不懂、大模型读得懂的「密文」：
 
