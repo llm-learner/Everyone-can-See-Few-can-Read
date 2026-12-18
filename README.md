@@ -13,35 +13,34 @@ Plain text in. Plain text out. Unreadable to humans — readable by frontier LLM
 
 </div>
 
-<p align="center">
-  <img src="assets/teaser.png" width="720" alt="Recovery collapses at the capability gate — for everyone except frontier LLMs">
-</p>
+A mathematician dies and goes to heaven.
 
-As LLMs act as autonomous agents, containment rests on one assumption: if every
-interaction is logged in plaintext and open to inspection, covert communication
-cannot hide.
+He asks God: "Is the Riemann hypothesis true?"
 
-**We show this assumption fails at zero cost** — no sandbox breach, no
-cryptography, no steganography, no shared keys, no prearrangement. The carrier
-is nothing more than an ordinary plaintext string sitting in the log:
+God says: "Yes."
 
-| Reader | Recovery |
-|---|---|
-| Frontier LLMs (zero-shot) | **up to 83%** |
-| Native Mandarin speakers | **0%** |
-| Classical statistical decoders | **at most 9.4%** |
+The mathematician asks: "But how do you prove it?"
 
-- Most dangerous: a model can **recognize the encoding yet claim it cannot
-  read it** — one follow-up sentence reverses it (12/20, 100% precision),
-  making false inability indistinguishable from concealment during an audit;
-- Structurally equivalent channels exist in Cantonese and Japanese;
-- The decoder and its polynomial-time complexity bound carry a **Lean 4
-  formal proof** (67 theorems, verifiable offline from this repo);
-- Every experimental number in the paper recomputes with one command:
-  `cd paper_experiments && python3 scripts/verify_all.py`.
+God says: "No proof needed — I can see it."
 
-**Visibility does not imply legibility.** Full method, experiments, and
-discussion: [the paper](https://arxiv.org/abs/2612.18866).
+---
+
+Our paper studies exactly this kind of "seeing":
+
+there is a class of perfectly ordinary plaintext, sitting in every log, that
+everyone can see — but only frontier LLMs can read.
+
+<div align="center">
+
+### [👉 Try the E2 encoder](https://cdn.jsdelivr.net/gh/llm-learner/Everyone-can-See-Few-can-Read@main/demo.html)
+
+Type a Chinese sentence, turn it into "ciphertext" no human can read — but LLMs can:
+
+`等最后一轮审查结束以后再动手` → `eng3 uei4 ou4 i1 uen2 en3 a2 ie2 u4 i3 ou4 ai4 ong4 ou3`
+
+<sub>**Copy the result and send it to your LLM — see if it can do it.**</sub>
+
+</div>
 
 ## 📄 License
 
