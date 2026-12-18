@@ -46,6 +46,13 @@ Type a Chinese sentence, turn it into "ciphertext" no human can read — but LLM
 
 </div>
 
+## 🤝 Contributing
+
+Found a bug in the encoder, or want to discuss defenses? Open an
+[Issue](https://github.com/llm-learner/Everyone-can-See-Few-can-Read/issues).
+Code and documentation improvements are welcome via
+[Pull Request](https://github.com/llm-learner/Everyone-can-See-Few-can-Read/pulls).
+
 ## 📄 License
 
 Code and data are released under the [MIT License](LICENSE). Third-party
