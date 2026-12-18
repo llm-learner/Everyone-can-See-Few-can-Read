@@ -11,7 +11,7 @@ yet unreadable to humans, and readable by frontier LLMs.
 [![arXiv](https://img.shields.io/badge/arXiv-TBD-b31b1b)](LINK)
 [![License](https://img.shields.io/badge/License-TBD-grey)](LINK)
 
-**[ Paper ]** · **[ arXiv ]** · **[ Interactive Demo ]** · **[ 中文介绍 ]**
+**[ Paper ]** · **[ arXiv ]** · **[ Interactive Demo ]** · **[ 中文介绍 ](README_zh.md)**
 
 </div>
 
