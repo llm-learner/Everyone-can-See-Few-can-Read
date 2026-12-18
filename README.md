@@ -49,7 +49,7 @@ Type a Chinese sentence, turn it into "ciphertext" no human can read — but LLM
 ## 👥 Author Contributions
 
 - **Wenchao Du**: proposed the idea, generalized the encoding across the three languages, designed the experiment framework, and wrote the paper.
-- **Yiming Wei**:
+- **Yiming Wei**: conducted LLM-to-LLM communication experiments, constructed the evaluation benchmark, reviewed the Lean formalization code, and contributed to paper writing.
 - **Peisheng Xu**: designed the ablation studies and contributed to the paper writing.
 - **Junyi Wang**:
 
