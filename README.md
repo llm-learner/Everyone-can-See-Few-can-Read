@@ -14,6 +14,10 @@ Plain text in. Plain text out. Unreadable to humans — readable by frontier LLM
 </div>
 
 <div align="center">
+  <img src="figure/show.png" width="100%" alt="A caveman cannot follow a conversation between modern humans. Today, a professor cannot follow a conversation between LLMs.">
+</div>
+
+<div align="center">
 
 A mathematician dies and goes to heaven.
 
@@ -46,12 +50,33 @@ Type a Chinese sentence, turn it into "ciphertext" no human can read — but LLM
 
 </div>
 
+## 📊 Key Findings
+
+**What happens if we strip away the onset of every Pinyin syllable, leaving only the rime and tone?**
+
+<div align="center">
+  <img src="figure/result.png" width="100%" alt="Recovery rates of 14 LLMs and native Mandarin speakers across four encoding schemes (E0–E3).">
+  <br>
+  <sub>Recovery rates of 14 LLMs and native Mandarin speakers across four encoding schemes</sub>
+</div>
+
+We use four encoding schemes that differ in which parts of each syllable they preserve:
+
+- **E0**: Tone-marked Pinyin
+- **E1**: Pinyin with tone digits
+- **E2**: Rime and tone only
+- **E3**: Onset only
+
+Things get interesting at **E2**. Humans and LLMs are looking at exactly the same text.
+
+**Everyone can see it. Few can read it.**
+
 ## 👥 Author Contributions
 
 - **Wenchao Du**: idea conception, three-language generalization of the encoding, experiment framework design, and paper writing.
 - **Yiming Wei**: LLM-to-LLM communication experiments, evaluation benchmark construction, Lean formalization review, and paper writing.
 - **Peisheng Xu**: ablation study design, follow-up experiments and failure-mode analysis, and paper writing.
-- **Junyi Wang**:
+- **Junyi Wang**: formalized the problem, developed the proofs in Lean, prepared the figures, and contributed to the paper writing.
 
 ## 📄 License
 
