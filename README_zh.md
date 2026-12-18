@@ -53,7 +53,7 @@
 **把拼音的声母去掉，只留下韵母和声调，会发生什么？**
 
 <div align="center">
-  <img src="figure/result.png" width="100%" alt="14 个大语言模型与中文母语者在四种编码下的原文恢复率（E0–E3）。">
+  <img src="figure/result.png" width="100%" alt="14 个大语言模型与中文母语者在四种编码下的原文恢复率（E0–E3）。在 E2 编码下，中文母语者的原文恢复率为 0%，Gemini-4-Neon 为 83%。">
   <br>
   <sub>14 个大语言模型与中文母语者在四种编码下的原文恢复率</sub>
 </div>

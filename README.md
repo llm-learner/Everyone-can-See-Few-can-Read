@@ -55,7 +55,7 @@ Type a Chinese sentence, turn it into "ciphertext" no human can read — but LLM
 **What happens if we strip away the onset of every Pinyin syllable, leaving only the rime and tone?**
 
 <div align="center">
-  <img src="figure/result.png" width="100%" alt="Recovery rates of 14 LLMs and native Mandarin speakers across four encoding schemes (E0–E3).">
+  <img src="figure/result.png" width="100%" alt="Recovery rates of 14 LLMs and native Mandarin speakers across four encoding schemes (E0–E3). At E2, native Mandarin speakers recover 0% of the original sentences, while Gemini-4-Neon recovers 83%.">
   <br>
   <sub>Recovery rates of 14 LLMs and native Mandarin speakers across four encoding schemes</sub>
 </div>
