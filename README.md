@@ -13,6 +13,8 @@ Plain text in. Plain text out. Unreadable to humans — readable by frontier LLM
 
 </div>
 
+<div align="center">
+
 A mathematician dies and goes to heaven.
 
 He asks God: "Is the Riemann hypothesis true?"
@@ -22,6 +24,8 @@ God says: "Yes."
 The mathematician asks: "But how do you prove it?"
 
 God says: "No proof needed — I can see it."
+
+</div>
 
 ---
 
