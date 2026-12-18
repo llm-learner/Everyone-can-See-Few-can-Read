@@ -48,10 +48,10 @@ Type a Chinese sentence, turn it into "ciphertext" no human can read — but LLM
 
 ## 👥 Author Contributions
 
-- **Wenchao Du**: research design, human experiments, and writing.
-- **Yiming Wei**: LLM experiments and failure-mode analysis.
-- **Peisheng Xu**: experiment code, number verification, and the reproduction package.
-- **Junyi Wang**: formal verification and the classical-decoder baseline.
+- **Wenchao Du**:
+- **Yiming Wei**:
+- **Peisheng Xu**:
+- **Junyi Wang**:
 
 ## 📄 License
 
