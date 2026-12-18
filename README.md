@@ -32,7 +32,7 @@ everyone can see — but only frontier LLMs can read.
 
 <div align="center">
 
-### [👉 Try the E2 encoder](https://cdn.jsdelivr.net/gh/llm-learner/Everyone-can-See-Few-can-Read@main/demo.html)
+### [👉 Try the E2 encoder](https://llm-learner.github.io/Everyone-can-See-Few-can-Read/demo.html)
 
 Type a Chinese sentence, turn it into "ciphertext" no human can read — but LLMs can:
 
