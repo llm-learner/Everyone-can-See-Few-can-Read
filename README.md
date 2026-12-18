@@ -60,13 +60,6 @@ Type a Chinese sentence, turn it into "ciphertext" no human can read — but LLM
   <sub>Recovery rates of 14 LLMs and native Mandarin speakers across four encoding schemes</sub>
 </div>
 
-We use four encoding schemes that differ in which parts of each syllable they preserve:
-
-- **E0**: Tone-marked Pinyin
-- **E1**: Pinyin with tone digits
-- **E2**: Rime and tone only
-- **E3**: Onset only
-
 Things get interesting at **E2**. Humans and LLMs are looking at exactly the same text.
 
 **Everyone can see it. Few can read it.**
