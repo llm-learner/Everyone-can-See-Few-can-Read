@@ -6,11 +6,10 @@
 
 明文进，明文出。人类读不懂，前沿大模型读得懂。
 
-[![Paper](https://img.shields.io/badge/Paper-TBD-blue)](LINK)
-[![arXiv](https://img.shields.io/badge/arXiv-TBD-b31b1b)](LINK)
-[![License](https://img.shields.io/badge/License-TBD-grey)](LINK)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.18866-b31b1b)](https://arxiv.org/abs/2612.18866)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-**[English](README.md)**
+**[English](README.md)** · **[论文](https://arxiv.org/abs/2612.18866)**
 
 </div>
 

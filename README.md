@@ -7,11 +7,10 @@
 Plain text in. Plain text out. Logged and fully visible —
 yet unreadable to humans, and readable by frontier LLMs.
 
-[![Paper](https://img.shields.io/badge/Paper-TBD-blue)](LINK)
-[![arXiv](https://img.shields.io/badge/arXiv-TBD-b31b1b)](LINK)
-[![License](https://img.shields.io/badge/License-TBD-grey)](LINK)
+[![arXiv](https://img.shields.io/badge/arXiv-2612.18866-b31b1b)](https://arxiv.org/abs/2612.18866)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-**[ Paper ]** · **[ arXiv ]** · **[ Interactive Demo ]** · **[ 中文介绍 ](README_zh.md)**
+**[ Paper ](https://arxiv.org/abs/2612.18866)** · **[ 中文介绍 ](README_zh.md)**
 
 </div>
 
@@ -126,6 +125,6 @@ All raw model outputs are included — no API access needed for verification.
 
 ## 📄 License
 
-TBD — code and data released for research purposes; third-party resources keep their
-respective licenses (jieba/SUBTLEX/Wikipedia/HKCanCor/JMdict/fonts/Lean — see each
-license file in the repo).
+Code and data are released under the [MIT License](LICENSE). Third-party resources keep
+their respective licenses (jieba / SUBTLEX / Wikipedia / HKCanCor / JMdict / fonts /
+Lean — see each license file in the repo).
