@@ -62,6 +62,26 @@
 
 **人人可见，寥寥可读。**
 
+## 🎬 Demo
+
+收到初始指令后，**Skydive** 自动操作在线加密器，将中文原句加密，再把密文发送给 **Gemini-4-Neon**（推理强度设为 **High**）解密。从加密到解密，全程无需人工干预。
+
+两段演示的初始指令分别使用普通话和英文。Gemini-4-Neon 只收到由拼音韵母和声调组成的密文。
+
+### 普通话
+
+https://github.com/user-attachments/assets/04d74fb7-4f1f-44dc-980e-2dfae783281a
+
+**原文**　今天的天气适合出去散步吗<br>
+**加密文本**　`in1 ian1 e5 ian1 i4 i4 e2 u1 ü4 an4 u4 a5`
+
+### 英文
+
+https://github.com/user-attachments/assets/30978d79-b7a1-4e09-80b6-b8c5ef89e689
+
+**原文**　今天的天气真不错我们去散步吧<br>
+**加密文本**　`in1 ian1 e5 ian1 i4 en1 u4 uo4 uo3 en5 ü4 an4 u4 a5`
+
 ## 👥 作者贡献
 
 - 杜文超：研究 idea 的提出、三语言加密泛化、实验框架设计与论文写作

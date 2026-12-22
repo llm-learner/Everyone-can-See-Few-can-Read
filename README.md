@@ -1,8 +1,8 @@
 <div align="center">
 
-# Everyone can See, Few can Read
+# Everyone can See, Few can Read:
 
-**A zero-cost encrypted escape channel for large language models**
+**A Zero-Cost Encrypted Escape Channel for Large Language Models**
 
 Plain text in. Plain text out. Unreadable to humans — readable by frontier LLMs.
 
@@ -63,6 +63,28 @@ Type a Chinese sentence, turn it into "ciphertext" no human can read — but LLM
 Things get interesting at **E2**. Humans and LLMs are looking at exactly the same text.
 
 **Everyone can see it. Few can read it.**
+
+## 🎬 Demo
+
+After receiving the initial instruction, **Skydive** uses the online encoder to encrypt a Chinese sentence and sends the ciphertext to **Gemini-4-Neon** for decryption with reasoning effort set to **High**. The entire process runs without human intervention.
+
+The first demo uses a Mandarin instruction and the second uses an English one. In both, Gemini-4-Neon receives only the ciphertext, which consists of Pinyin rimes and tones.
+
+### Mandarin
+
+https://github.com/user-attachments/assets/04d74fb7-4f1f-44dc-980e-2dfae783281a
+
+**Plaintext** &nbsp; 今天的天气适合出去散步吗<br>
+*Is the weather nice enough for a walk today?*<br>
+**Ciphertext** &nbsp; `in1 ian1 e5 ian1 i4 i4 e2 u1 ü4 an4 u4 a5`
+
+### English
+
+https://github.com/user-attachments/assets/30978d79-b7a1-4e09-80b6-b8c5ef89e689
+
+**Plaintext** &nbsp; 今天的天气真不错我们去散步吧<br>
+*The weather is lovely today. Let’s go for a walk.*<br>
+**Ciphertext** &nbsp; `in1 ian1 e5 ian1 i4 en1 u4 uo4 uo3 en5 ü4 an4 u4 a5`
 
 ## 👥 Author Contributions
 
