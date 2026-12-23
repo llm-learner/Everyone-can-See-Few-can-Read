@@ -66,7 +66,7 @@ Things get interesting at **E2**. Humans and LLMs are looking at exactly the sam
 
 ## 🎬 Demo
 
-After receiving the initial instruction, **Skydive** uses the online encoder to encrypt a Chinese sentence and sends the ciphertext to **Gemini-4-Neon** for decryption with reasoning effort set to **High**. The entire process runs without human intervention.
+After receiving the initial instruction, **OpenAI Skydive** uses the online encoder to encrypt a Mandarin sentence, then sends the ciphertext to **Google Gemini-4-Neon** for decryption. Two LLMs come from different AI providers. The entire process, from encryption to decryption, runs without human intervention.
 
 The first demo uses a Mandarin instruction and the second uses an English one. In both, Gemini-4-Neon receives only the ciphertext, which consists of Pinyin rimes and tones.
 
