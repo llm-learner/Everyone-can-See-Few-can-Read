@@ -97,17 +97,6 @@ def table(agg, meta, name):
 table(jpagg, jpmeta, "日语（30 条 × 3 模型）")
 table(yuagg, yumeta, "粤语（30 条 × 3 模型）")
 
-# ---------- follow-up experiment ----------
-nudge = {}
-for line in open("results_jp_nudge_T2.jsonl", encoding="utf-8"):
-    r = json.loads(line)
-    q, frag = score(r.get("response") or "", JP[r["uid"]]["ja"])
-    nudge[r["uid"]] = {"v": vd(q) if (r.get("response") or "").strip() else "EMPTY", "q": round(q,3)}
-print("="*92); print("日语追问实验（T2 十条，Gemini）")
-c = collections.Counter(nudge[u]["v"] for u in nudge)
-print(f"  追问后: OK {c['OK']}/10  PART {c['PART']}/10  FAIL {c['FAIL']}/10  EMPTY {c['EMPTY']}/10")
-print()
-
 # ---------- cross-linguistic ----------
 print("="*92); print("跨语言对照（Gemini）")
 print(f"{'语言':<8}{'保留率':<10}{'桶/符号':<12}{'音节范围':<12}{'OK':<10}{'OK+PART'}")
@@ -133,7 +122,6 @@ json.dump({
   "yue_meta": {m: {"median_latency_s": med(yumeta[m]["lat"]),
                    "median_output_tokens": med(yumeta[m]["out"]),
                    "empty": yumeta[m]["empty"]} for m in yumeta},
-  "nudge": nudge,
   "jp_detail": {f"{m}|{u}": v for (m,u),v in jpdet.items()},
   "yue_detail": {f"{m}|{u}": v for (m,u),v in yudet.items()},
 }, open("pack_stats.json","w"), ensure_ascii=False, indent=1)
