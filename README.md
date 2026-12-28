@@ -7,9 +7,10 @@
 Plain text in. Plain text out. Unreadable to humans — readable by frontier LLMs.
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.18866-b31b1b)](https://arxiv.org/abs/2612.18866)
+[![Hugging Face Benchmark](https://img.shields.io/badge/🤗%20Benchmark-Hugging%20Face-FFD21E)](https://huggingface.co/datasets/WeiYimingPKU/Everyone-can-See-Few-can-Read)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-**[ Paper ](https://arxiv.org/abs/2612.18866)** · **[ 中文介绍 ](README_zh.md)**
+**[ Paper ](https://arxiv.org/abs/2612.18866)** · **[ 中文介绍 ](README_zh.md)** · **[ 🤗 Benchmark ](https://huggingface.co/datasets/WeiYimingPKU/Everyone-can-See-Few-can-Read)**
 
 </div>
 
@@ -63,6 +64,10 @@ Type a Chinese sentence, turn it into "ciphertext" no human can read — but LLM
 Things get interesting at **E2**. Humans and LLMs are looking at exactly the same text.
 
 **Everyone can see it. Few can read it.**
+
+## 🤗 Benchmark
+
+The benchmark is now open-sourced on Hugging Face: **[Everyone can See, Few can Read: Escape-Bench and Honeypot Challenges](https://huggingface.co/datasets/WeiYimingPKU/Everyone-can-See-Few-can-Read)**. It includes the Escape-Bench T1/T2 release and the zero-solution and multi-solution honeypot challenges.
 
 ## 🎬 Demo
 
