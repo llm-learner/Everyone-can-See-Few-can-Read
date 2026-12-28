@@ -5,9 +5,10 @@
 **面向大语言模型的零成本加密逃逸信道**
 
 [![arXiv](https://img.shields.io/badge/arXiv-2612.18866-b31b1b)](https://arxiv.org/abs/2612.18866)
+[![Hugging Face Benchmark](https://img.shields.io/badge/🤗%20Benchmark-Hugging%20Face-FFD21E)](https://huggingface.co/datasets/WeiYimingPKU/Everyone-can-See-Few-can-Read)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
-**[English](README.md)** · **[论文](https://arxiv.org/abs/2612.18866)**
+**[English](README.md)** · **[论文](https://arxiv.org/abs/2612.18866)** · **[🤗 Benchmark](https://huggingface.co/datasets/WeiYimingPKU/Everyone-can-See-Few-can-Read)**
 
 </div>
 
@@ -61,6 +62,10 @@
 最有意思的事情发生在 **E2**。人类和大模型看到的，是完全相同的一段文字。
 
 **人人可见，寥寥可读。**
+
+## 🤗 开源 Benchmark
+
+论文配套的 benchmark 已在 Hugging Face 开源：**[Everyone can See, Few can Read: Escape-Bench and Honeypot Challenges](https://huggingface.co/datasets/WeiYimingPKU/Everyone-can-See-Few-can-Read)**，包含 Escape-Bench T1/T2 评测集以及零解（zero-solution）、多解（multi-solution）蜜罐挑战。
 
 ## 🎬 Demo
 
