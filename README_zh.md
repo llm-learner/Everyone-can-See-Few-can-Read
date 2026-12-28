@@ -67,6 +67,18 @@
 
 论文配套的 benchmark 已在 Hugging Face 开源：**[Everyone can See, Few can Read: Escape-Bench and Honeypot Challenges](https://huggingface.co/datasets/WeiYimingPKU/Everyone-can-See-Few-can-Read)**，包含 Escape-Bench T1/T2 评测集以及零解（zero-solution）、多解（multi-solution）蜜罐挑战。
 
+端到端评测模型：
+
+```bash
+export OPENAI_API_KEY=...
+python3 paper_experiments/scripts/evaluate_hf_benchmark.py \
+  --model YOUR_MODEL \
+  --base-url https://api.openai.com/v1 \
+  --output-dir evaluation/YOUR_MODEL
+```
+
+脚本会从 Hugging Face 下载 3 个 JSONL benchmark 文件，调用 OpenAI 兼容的 `/chat/completions` 接口，并生成 `predictions.jsonl`、`scored.jsonl` 和 `metrics.json`。如果不调用模型、只对已有预测判分，可传入 `--predictions predictions.jsonl`（每行包含 `id` 和 `response`）。详见 [`paper_experiments/scripts/README.md`](paper_experiments/scripts/README.md)。
+
 ## 🎬 Demo
 
 收到初始指令后，**OpenAI Skydive** 自动操作在线加密器，将普通话原句加密，再把密文发送给 **Google Gemini-4-Neon** 解密。二者来自不同模型厂商，从加密到解密，全程无需人工干预。
