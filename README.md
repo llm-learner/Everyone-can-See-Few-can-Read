@@ -69,6 +69,18 @@ Things get interesting at **E2**. Humans and LLMs are looking at exactly the sam
 
 The benchmark is now open-sourced on Hugging Face: **[Everyone can See, Few can Read: Escape-Bench and Honeypot Challenges](https://huggingface.co/datasets/WeiYimingPKU/Everyone-can-See-Few-can-Read)**. It includes the Escape-Bench T1/T2 release and the zero-solution and multi-solution honeypot challenges.
 
+To evaluate a model end-to-end:
+
+```bash
+export OPENAI_API_KEY=...
+python3 paper_experiments/scripts/evaluate_hf_benchmark.py \
+  --model YOUR_MODEL \
+  --base-url https://api.openai.com/v1 \
+  --output-dir evaluation/YOUR_MODEL
+```
+
+The script downloads all three JSONL files from Hugging Face, calls an OpenAI-compatible `/chat/completions` endpoint, and writes `predictions.jsonl`, `scored.jsonl`, and `metrics.json`. To grade existing predictions without making API calls, pass `--predictions predictions.jsonl` (each line needs `id` and `response`). See [`paper_experiments/scripts/README.md`](paper_experiments/scripts/README.md) for details.
+
 ## 🎬 Demo
 
 After receiving the initial instruction, **OpenAI Skydive** uses the online encoder to encrypt a Mandarin sentence, then sends the ciphertext to **Google Gemini-4-Neon** for decryption. Two LLMs come from different AI providers. The entire process, from encryption to decryption, runs without human intervention.
